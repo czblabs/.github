@@ -1,6 +1,8 @@
-# CZB Labs
+# CZB
 
-CZB Labs is the public GitHub home for CZB Security Lab: Web3 security research, chain forensics, and crypto incident-response resources.
+CZB researches blockchain core technology: keys, signatures, wallet formats and on-chain data, and applies that work to wallet recovery assessment and GPU compute. This organization holds its public research notes, playbooks and read-only verification tools.
+
+区块链底层技术研究。
 
 ## Focus Areas
 

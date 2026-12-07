@@ -1,2 +1,2 @@
 # .github
-Organization profile for CZB Labs.
+Organization profile for CZB.
